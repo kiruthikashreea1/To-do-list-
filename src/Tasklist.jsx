@@ -40,7 +40,11 @@ function Tasklist() {
     return (
         <>
             <h2>My Task List</h2>
-
+               <img
+            src="/todo-screenshot.png"
+            alt="My To Do List"
+            width="400"
+        />
             <div className="inputbox">
 
                 <input
